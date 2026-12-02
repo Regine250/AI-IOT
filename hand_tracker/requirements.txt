@@ -1,0 +1,4 @@
+flask>=3.0
+requests>=2.31
+opencv-python>=4.8
+mediapipe==0.10.30   # needs Python 3.9-3.12; newer mediapipe drops mp.solutions
